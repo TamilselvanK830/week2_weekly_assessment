@@ -1,40 +1,22 @@
-
 import pandas as pd
 import numpy as np
-
 from sklearn.model_selection import train_test_split
 from sklearn.impute import SimpleImputer
 from sklearn.preprocessing import StandardScaler, OneHotEncoder, OrdinalEncoder
 from sklearn.compose import ColumnTransformer
 from sklearn.pipeline import Pipeline
-
 from sklearn.linear_model import LogisticRegression
 from sklearn.tree import DecisionTreeClassifier
 from sklearn.ensemble import RandomForestClassifier
-
 from sklearn.metrics import accuracy_score, classification_report
-
 from xgboost import XGBClassifier
 
-
-# ==========================================
-# 1. LOAD DATASET
-# ==========================================
-
 df = pd.read_csv("loan_customer_dataset.csv")
-
 print("Dataset Shape:", df.shape)
-
 df = df.drop(columns=["customer_id"])
 
-# Separate features and target
 X = df.drop(columns=["loan_default"])
 y = df["loan_default"]
-
-
-# ==========================================
-# 2. FEATURE ENGINEERING
-# ==========================================
 
 def create_features(data):
 
@@ -63,11 +45,6 @@ def create_features(data):
 
 X = create_features(X)
 
-
-# ==========================================
-# 3. TRAIN VALIDATION SPLIT
-# ==========================================
-
 X_train, X_val, y_train, y_val = train_test_split(
     X,
     y,
@@ -78,12 +55,6 @@ X_train, X_val, y_train, y_val = train_test_split(
 
 print("\nTraining Shape:", X_train.shape)
 print("Validation Shape:", X_val.shape)
-
-
-# ==========================================
-# 4. PREPROCESSING
-# ==========================================
-
 numeric_columns = X_train.select_dtypes(
     include=["int64", "float64"]
 ).columns.tolist()
@@ -131,11 +102,6 @@ preprocessor = ColumnTransformer([
     ("ordinal", ordinal_pipeline, ordinal_columns)
 ])
 
-
-# ==========================================
-# 5. LOGISTIC REGRESSION
-# ==========================================
-
 logistic_model = Pipeline([
     ("preprocessing", preprocessor),
     ("model", LogisticRegression(max_iter=2000))
@@ -151,11 +117,6 @@ logistic_accuracy = accuracy_score(
 
 print("\n===== LOGISTIC REGRESSION =====")
 print("Validation Accuracy:", round(logistic_accuracy, 4))
-
-
-# ==========================================
-# 6. DECISION TREE
-# ==========================================
 
 decision_tree = Pipeline([
     ("preprocessing", preprocessor),
@@ -175,11 +136,6 @@ tree_accuracy = accuracy_score(
 
 print("\n===== DECISION TREE =====")
 print("Validation Accuracy:", round(tree_accuracy, 4))
-
-
-# ==========================================
-# 7. RANDOM FOREST WITH OOB SCORE
-# ==========================================
 
 random_forest = Pipeline([
     ("preprocessing", preprocessor),
@@ -206,14 +162,6 @@ forest_model = random_forest.named_steps["model"]
 print("\n===== RANDOM FOREST =====")
 print("Validation Accuracy:", round(forest_accuracy, 4))
 print("OOB Score:", round(forest_model.oob_score_, 4))
-
-
-# ==========================================
-# 8. XGBOOST WITH EARLY STOPPING
-# ==========================================
-
-# Preprocess training and validation data separately.
-# Fit preprocessing only on training data.
 
 xgb_preprocessor = preprocessor
 
@@ -249,11 +197,6 @@ print("\n===== XGBOOST =====")
 print("Validation Accuracy:", round(xgb_accuracy, 4))
 print("Best Iteration:", xgb_model.best_iteration)
 
-
-# ==========================================
-# 9. RESULTS TABLE
-# ==========================================
-
 results = pd.DataFrame({
     "Model": [
         "Logistic Regression",
@@ -273,20 +216,8 @@ print("\n===== MODEL COMPARISON =====")
 print(results)
 
 results.to_csv("classification_results.csv", index=False)
-
-
-# ==========================================
-# 10. CLASSIFICATION REPORTS
-# ==========================================
-
 print("\n===== XGBOOST CLASSIFICATION REPORT =====")
 print(classification_report(y_val, xgb_predictions))
-
-
-
-# ==========================================
-# 11. LOGISTIC REGRESSION PROBABILITIES
-# ==========================================
 
 print("\n===== LOGISTIC REGRESSION PROBABILITIES =====")
 
@@ -306,12 +237,6 @@ probability_results = pd.DataFrame({
 })
 
 print(probability_results.round(4))
-
-
-# ==========================================
-# 12. RANDOM FOREST FEATURE IMPORTANCE
-# ==========================================
-
 print("\n===== RANDOM FOREST TOP 5 FEATURES =====")
 
 forest_preprocessor = random_forest.named_steps["preprocessing"]
@@ -334,11 +259,6 @@ forest_results = forest_results.sort_values(
 
 print(forest_results.head(5).to_string(index=False))
 
-
-# ==========================================
-# 13. XGBOOST FEATURE IMPORTANCE
-# ==========================================
-
 print("\n===== XGBOOST TOP 5 FEATURES =====")
 
 xgb_feature_importance = xgb_model.feature_importances_
@@ -355,27 +275,20 @@ xgb_results = xgb_results.sort_values(
 
 print(xgb_results.head(5).to_string(index=False))
 
-
-# ==========================================
-# 14. LINEAR REGRESSION, RIDGE AND LASSO
-# ==========================================
-
 from sklearn.linear_model import LinearRegression, Ridge, Lasso
 from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
 
 print("\n===== REGRESSION MODELS =====")
 
-# Target: loan_amount
 X_reg = df.drop(columns=["loan_amount"])
 y_reg = df["loan_amount"]
 
-# Remove customer ID and target-related engineered features
 X_reg = X_reg.drop(
     columns=["customer_id", "loan_default"],
     errors="ignore"
 )
 
-# Create features without using loan_amount
+
 def regression_features(data):
     data = data.copy()
 
@@ -402,7 +315,7 @@ X_reg_train, X_reg_val, y_reg_train, y_reg_val = train_test_split(
     random_state=42
 )
 
-# Identify columns
+
 reg_numeric = X_reg_train.select_dtypes(
     include=["int64", "float64"]
 ).columns.tolist()
@@ -416,7 +329,6 @@ reg_categorical = [
 
 reg_ordinal = ["education_level"]
 
-# Preprocessing
 reg_numeric_pipeline = Pipeline([
     ("imputer", SimpleImputer(strategy="median")),
     ("scaler", StandardScaler())
@@ -447,7 +359,6 @@ reg_preprocessor = ColumnTransformer([
     ("ordinal", reg_ordinal_pipeline, reg_ordinal)
 ])
 
-# Three regression models
 regression_models = {
     "Linear Regression": LinearRegression(),
     "Ridge": Ridge(alpha=1.0),
@@ -485,11 +396,9 @@ for name, model in regression_models.items():
     print("RMSE:", round(rmse, 2))
     print("R2 Score:", round(r2, 4))
 
-    # Print coefficients
     print("First 10 Coefficients:")
     print(fitted_model.coef_[:10].round(4))
 
-    # Count Lasso zero coefficients
     if name == "Lasso":
         zero_count = np.sum(
             np.isclose(fitted_model.coef_, 0)
@@ -497,7 +406,6 @@ for name, model in regression_models.items():
 
         print("Lasso Zero Coefficients:", zero_count)
 
-# Results table
 regression_table = pd.DataFrame(regression_results)
 
 print("\n===== REGRESSION COMPARISON =====")
@@ -508,10 +416,6 @@ regression_table.to_csv(
     index=False
 )
 
-# ==========================================
-# 15. K-MEANS CLUSTERING
-# ==========================================
-
 import matplotlib.pyplot as plt
 
 from sklearn.cluster import KMeans
@@ -519,20 +423,18 @@ from sklearn.metrics import silhouette_score
 
 print("\n===== K-MEANS CLUSTERING =====")
 
-# Select three numeric columns
 cluster_data = df[
     ["income", "credit_score", "loan_amount"]
 ].copy()
 
-# Handle missing values
+
 imputer = SimpleImputer(strategy="median")
 cluster_imputed = imputer.fit_transform(cluster_data)
 
-# Scale features
+
 scaler = StandardScaler()
 cluster_scaled = scaler.fit_transform(cluster_imputed)
 
-# Test K from 2 to 8
 inertia_values = []
 silhouette_values = []
 k_values = range(2, 9)
@@ -562,11 +464,6 @@ for k in k_values:
         f"Silhouette Score = {score:.4f}"
     )
 
-
-# ==========================================
-# 16. ELBOW CURVE
-# ==========================================
-
 plt.figure(figsize=(8, 5))
 
 plt.plot(
@@ -584,11 +481,6 @@ plt.grid(True)
 plt.savefig("kmeans_elbow.png", dpi=300)
 plt.show()
 
-
-# ==========================================
-# 17. SILHOUETTE SCORE PLOT
-# ==========================================
-
 plt.figure(figsize=(8, 5))
 
 plt.plot(
@@ -605,11 +497,6 @@ plt.grid(True)
 
 plt.savefig("kmeans_silhouette.png", dpi=300)
 plt.show()
-
-
-# ==========================================
-# 18. FINAL CUSTOMER SEGMENTS
-# ==========================================
 
 best_k = list(k_values)[
     np.argmax(silhouette_values)
@@ -638,7 +525,4 @@ print(segment_summary)
 print("\nNumber of Customers in Each Segment:")
 print(df["customer_segment"].value_counts().sort_index())
 
-# Save customer segments
 df.to_csv("customer_segments.csv", index=False)
-
-print("\nK-Means clustering completed!")
