@@ -1,0 +1,201 @@
+signup_date,age,gender,employment_type,education_level,marital_status,property_area,income,loan_amount,loan_term_months,credit_score,existing_loans,loan_default,customer_segment
+2024-10-11,24,Male,Business,Graduate,Married,Urban,66795.0,133790.0,36,551.0,1,1,6
+2023-12-01,51,Female,Self-employed,Postgraduate,Divorced,Semiurban,38079.0,509039.0,48,583.0,2,0,2
+2020-01-03,47,Male,Salaried,Graduate,Married,Urban,49680.0,760923.0,24,769.0,1,1,3
+2025-12-13,38,Female,Salaried,Graduate,Single,Semiurban,86583.0,173905.0,72,738.0,0,0,0
+2020-02-22,38,Male,Salaried,Postgraduate,Single,Urban,50162.0,605489.0,60,633.0,0,1,1
+2020-03-10,55,Male,Unemployed,Graduate,Single,Rural,74225.0,390865.0,60,582.0,1,0,6
+2023-02-05,24,Male,Salaried,Graduate,Single,Rural,37460.0,438962.0,24,487.0,0,0,2
+2020-08-20,48,Male,Salaried,Postgraduate,Married,,53480.0,260478.0,36,645.0,2,1,6
+2020-07-27,29,Male,Business,Diploma,Married,Semiurban,37100.0,389798.0,36,837.0,0,0,3
+2024-02-06,24,Male,Unemployed,Graduate,Married,Rural,50541.0,684008.0,48,708.0,1,1,1
+2024-05-13,42,Female,Salaried,Graduate,Single,Urban,76487.0,554878.0,36,644.0,1,0,1
+2020-09-16,60,Male,Salaried,High School,Married,Rural,19999.0,761816.0,12,710.0,1,1,3
+2025-11-09,50,Male,Salaried,Graduate,Single,Semiurban,67557.0,661934.0,36,579.0,0,1,1
+2021-12-03,51,Male,Salaried,Diploma,Divorced,Rural,63230.0,529036.0,36,661.0,0,0,1
+2021-11-28,49,Male,Salaried,High School,Single,Rural,44929.0,763908.0,36,686.0,3,1,1
+2021-10-12,52,Male,Self-employed,Graduate,Married,Urban,26187.0,529019.0,24,674.0,0,1,2
+2022-10-07,41,Female,Business,Diploma,Single,Semiurban,,599038.0,36,731.0,2,1,3
+2021-01-24,26,Male,Salaried,Graduate,Married,Semiurban,46351.0,396617.0,48,702.0,1,1,5
+2022-07-19,54,Female,Self-employed,Postgraduate,Married,Urban,63119.0,461978.0,36,723.0,1,0,0
+2021-04-05,39,Female,Salaried,Postgraduate,Married,Urban,58481.0,324464.0,36,635.0,1,0,6
+2020-04-22,41,Male,Business,Diploma,Single,Rural,93239.0,628125.0,48,738.0,3,0,0
+2022-03-18,35,Male,Self-employed,Diploma,Married,Urban,52734.0,237905.0,60,786.0,3,1,0
+2024-01-12,28,Male,Business,Diploma,Married,Semiurban,35483.0,590823.0,36,617.0,1,1,2
+2024-07-29,58,Female,Business,High School,Married,Rural,61944.0,415683.0,48,622.0,1,1,6
+2022-02-13,52,Male,Salaried,Postgraduate,Married,Urban,62840.0,660824.0,72,767.0,1,1,3
+2021-12-10,46,Female,Salaried,Graduate,Divorced,Semiurban,87902.0,585156.0,48,668.0,1,1,4
+2024-09-21,37,Female,Salaried,Diploma,Single,Rural,76372.0,777716.0,60,771.0,2,0,1
+2024-02-01,53,Female,Salaried,Postgraduate,Single,Semiurban,65851.0,581539.0,60,651.0,1,0,1
+2024-12-28,42,Female,Business,Diploma,Single,Urban,90193.0,167033.0,12,775.0,1,1,0
+2025-06-08,38,Female,Salaried,High School,Single,Urban,31847.0,437948.0,36,689.0,4,1,5
+2024-12-04,39,Male,Business,High School,Married,Rural,43925.0,239039.0,48,697.0,0,1,5
+2025-08-13,30,Male,Salaried,Graduate,Divorced,Urban,37615.0,356710.0,72,782.0,1,1,3
+2022-07-01,24,Male,Salaried,Graduate,Divorced,Semiurban,49424.0,722021.0,36,656.0,2,1,1
+2022-05-14,43,Female,Salaried,Diploma,Married,Urban,27713.0,564756.0,24,619.0,0,1,2
+2021-12-05,56,Female,Self-employed,Postgraduate,Married,Semiurban,71973.0,324193.0,48,651.0,0,1,6
+2021-05-30,23,Female,Self-employed,Postgraduate,Married,Rural,53111.0,267531.0,24,709.0,0,1,5
+2024-06-28,55,Male,Salaried,Postgraduate,Divorced,Semiurban,25642.0,455901.0,60,578.0,4,0,2
+2024-04-14,54,Female,Salaried,Diploma,Single,Rural,35657.0,231019.0,48,721.0,0,1,5
+2024-10-21,32,Male,Self-employed,High School,Married,Urban,64897.0,329195.0,60,645.0,0,0,6
+2021-01-01,46,Male,Salaried,Postgraduate,Married,Semiurban,76439.0,506162.0,60,755.0,0,1,0
+2022-12-12,27,Female,Business,Diploma,Single,,101928.0,657956.0,48,524.0,0,1,4
+2021-05-01,51,Male,Salaried,Graduate,Married,Semiurban,122105.0,559577.0,48,629.0,2,1,4
+2025-05-10,49,Male,,Graduate,Divorced,Urban,67117.0,50000.0,60,570.0,1,1,6
+2021-08-08,35,Female,Salaried,High School,Divorced,Rural,36230.0,504786.0,60,626.0,2,1,2
+2020-11-11,23,Male,Salaried,Graduate,Married,Urban,15000.0,462966.0,60,696.0,2,1,2
+2023-06-02,59,Male,Salaried,Postgraduate,Married,Semiurban,63890.0,524500.0,12,668.0,3,0,1
+2025-04-10,38,Male,Salaried,Graduate,Single,Rural,40115.0,740918.0,48,664.0,0,1,1
+2020-07-29,56,Male,Unemployed,Graduate,Single,Urban,48862.0,78617.0,36,670.0,3,0,5
+2021-12-15,48,Female,Salaried,Postgraduate,Married,Urban,44534.0,343601.0,60,693.0,2,1,5
+2020-12-02,52,Female,,Graduate,Married,Urban,54903.0,556363.0,48,614.0,0,1,1
+2021-11-05,51,Male,Salaried,Graduate,Married,Urban,81452.0,165313.0,36,726.0,3,0,0
+2023-03-15,28,Male,Salaried,Postgraduate,Married,Urban,61455.0,715671.0,24,723.0,3,1,1
+2021-09-06,35,Male,Self-employed,Graduate,Married,Semiurban,54510.0,516304.0,36,705.0,1,0,3
+2020-05-27,39,Female,Salaried,Diploma,Married,Urban,35216.0,602385.0,60,716.0,4,0,3
+2023-01-22,40,Female,Self-employed,High School,Single,Semiurban,21157.0,347230.0,36,699.0,1,0,5
+2021-05-11,22,Female,Salaried,Diploma,Single,Urban,47301.0,596477.0,24,812.0,2,1,3
+2020-01-02,42,Male,,Graduate,Single,Urban,56817.0,642325.0,60,674.0,5,1,1
+2020-07-09,27,Male,Salaried,Graduate,Single,Urban,96894.0,491918.0,60,660.0,1,0,4
+2022-08-13,50,Male,Business,Graduate,Married,Semiurban,60866.0,492192.0,24,631.0,3,1,1
+2025-02-06,48,Female,Salaried,Diploma,Married,Semiurban,79620.0,498662.0,36,613.0,1,1,4
+2024-08-24,57,Male,Salaried,Graduate,Single,Urban,47015.0,294598.0,72,599.0,3,1,6
+2020-08-04,50,Female,Business,Postgraduate,Married,Rural,31931.0,423445.0,60,622.0,2,0,2
+2020-03-17,35,Female,Self-employed,Diploma,Married,Semiurban,36767.0,422546.0,48,675.0,0,1,5
+2022-01-10,59,Male,Business,Graduate,Single,Urban,42045.0,519011.0,36,702.0,1,0,3
+2023-11-30,37,Male,Salaried,Graduate,Single,Rural,104826.0,629968.0,36,683.0,1,0,4
+2024-06-24,34,Male,Self-employed,Graduate,Single,Urban,39929.0,259464.0,12,630.0,0,1,5
+2024-12-08,57,Male,Business,High School,Married,Urban,76447.0,427498.0,60,739.0,0,0,0
+2022-01-19,35,Male,Self-employed,Graduate,Single,Semiurban,38136.0,716662.0,12,,1,1,1
+2021-01-03,24,Female,Salaried,Postgraduate,Single,Urban,78495.0,316154.0,12,670.0,0,0,0
+2020-02-27,39,Male,Self-employed,Graduate,Single,Urban,66469.0,301995.0,60,638.0,0,1,6
+2020-11-17,52,Male,Self-employed,Postgraduate,Married,Semiurban,,486415.0,72,716.0,3,0,3
+2020-05-22,28,Female,Unemployed,Postgraduate,Single,Urban,57103.0,601989.0,60,692.0,2,1,1
+2025-03-01,39,Female,Salaried,Diploma,Married,Rural,43595.0,452057.0,36,586.0,3,1,2
+2021-08-11,26,Male,Salaried,Graduate,Single,Rural,67814.0,689213.0,48,676.0,1,1,1
+2024-12-08,48,Female,Business,Graduate,Married,Semiurban,47990.0,604223.0,36,697.0,4,1,1
+2023-04-26,40,Female,Salaried,Postgraduate,Married,Semiurban,31037.0,601528.0,36,622.0,2,1,2
+2023-03-26,34,Female,Self-employed,High School,Married,Semiurban,29885.0,549741.0,48,692.0,0,1,3
+2022-09-23,30,Female,Salaried,Graduate,Single,Rural,61797.0,868978.0,36,585.0,0,1,1
+2024-11-29,43,Male,Salaried,Postgraduate,Married,Urban,92740.0,413071.0,48,767.0,2,0,0
+2020-04-05,47,Female,Self-employed,Diploma,Married,Urban,61520.0,89366.0,60,761.0,0,0,0
+2020-07-22,58,Male,Salaried,Graduate,Single,Semiurban,55390.0,738766.0,72,664.0,2,0,1
+2022-07-16,38,Female,Salaried,Diploma,Single,Semiurban,64288.0,367614.0,12,704.0,5,1,0
+2022-05-14,27,Female,Self-employed,Postgraduate,Married,Urban,86732.0,469418.0,36,523.0,0,0,4
+2023-04-10,54,Male,Self-employed,Postgraduate,Married,Semiurban,62826.0,685719.0,24,605.0,0,1,1
+2024-06-04,46,Male,Business,Diploma,Single,Urban,48960.0,161593.0,36,661.0,5,1,5
+2023-07-11,49,Female,Salaried,Graduate,Single,Rural,82338.0,224704.0,36,610.0,2,0,6
+2021-07-18,24,Female,Salaried,Diploma,Married,Urban,67433.0,161770.0,24,726.0,0,0,0
+2021-12-18,33,Male,Unemployed,Graduate,Married,Urban,91787.0,307055.0,60,810.0,4,0,0
+2024-07-06,51,Female,Salaried,Graduate,Married,Urban,62031.0,529135.0,48,,4,0,1
+2021-03-17,54,Female,Salaried,Postgraduate,Divorced,Urban,31062.0,544354.0,60,626.0,2,0,2
+2023-01-09,38,Male,Salaried,,Married,Urban,27900.0,499729.0,12,695.0,2,1,3
+2023-03-26,53,Male,,Diploma,Single,Urban,94320.0,195702.0,12,785.0,1,0,0
+2024-07-01,54,Male,Business,Graduate,Married,Urban,95921.0,50000.0,36,601.0,0,0,6
+2024-04-14,36,Female,Self-employed,Graduate,Married,Urban,54051.0,459784.0,24,696.0,2,0,3
+2022-10-15,56,Male,Self-employed,Graduate,Single,Urban,49570.0,365080.0,36,798.0,1,0,3
+2021-11-08,32,Female,Salaried,High School,Single,Urban,90152.0,532689.0,72,573.0,2,1,4
+2022-03-17,30,Male,Salaried,Diploma,Married,Urban,33645.0,576352.0,36,597.0,3,1,2
+2022-06-20,48,Female,Salaried,Postgraduate,Married,Urban,38316.0,474883.0,24,652.0,0,1,2
+2021-04-25,46,Male,Salaried,High School,Single,Urban,72153.0,586824.0,48,646.0,2,0,1
+2023-10-02,26,Male,Salaried,Diploma,Married,Urban,49319.0,491258.0,48,733.0,1,1,3
+2021-04-01,54,Female,Salaried,Postgraduate,Married,Urban,57887.0,545412.0,48,,4,0,1
+2023-11-22,28,Male,Salaried,High School,Married,Rural,54404.0,323159.0,36,565.0,1,1,6
+2024-07-04,53,Female,Self-employed,Graduate,Married,Rural,65427.0,417670.0,60,714.0,2,1,0
+2025-10-08,21,Female,Self-employed,Diploma,Married,Rural,,485420.0,24,642.0,2,0,1
+2020-09-17,52,Female,Salaried,Postgraduate,Married,Semiurban,59993.0,597695.0,36,763.0,1,1,3
+2024-07-22,52,Female,Salaried,Graduate,Single,Semiurban,72167.0,379127.0,48,639.0,2,0,6
+2020-07-07,52,Male,Business,Postgraduate,Married,Urban,15000.0,543810.0,60,639.0,3,1,2
+2022-01-08,47,Female,Self-employed,Diploma,Married,Rural,56928.0,402149.0,36,715.0,2,0,0
+2021-01-21,39,Female,Business,Graduate,Single,Rural,,428842.0,48,730.0,3,1,3
+2020-12-21,49,Male,,Graduate,Single,Rural,31186.0,599313.0,12,709.0,5,1,3
+2021-01-19,32,Male,Business,Diploma,Single,Rural,38681.0,91249.0,24,570.0,1,1,6
+2020-04-06,52,Female,Salaried,Diploma,Married,Semiurban,50649.0,216635.0,12,715.0,2,1,5
+2024-12-08,43,Male,Salaried,High School,Married,Rural,78150.0,183207.0,60,613.0,0,1,6
+2020-05-13,39,Female,Salaried,Postgraduate,Single,Rural,28819.0,50000.0,36,695.0,3,0,5
+2022-05-23,41,Female,Salaried,Graduate,Married,Urban,58674.0,327912.0,60,587.0,2,0,6
+2024-03-11,43,Female,Salaried,Graduate,Married,Rural,47348.0,584898.0,12,709.0,1,0,3
+2025-12-09,22,Male,Salaried,Graduate,Single,Urban,50791.0,398721.0,60,628.0,0,1,6
+2025-02-13,26,Male,Self-employed,Graduate,Married,Rural,80061.0,485602.0,60,597.0,4,1,4
+2020-10-27,30,Male,Salaried,Graduate,Single,Rural,69839.0,646059.0,24,726.0,1,1,1
+2025-12-04,25,Male,Salaried,Graduate,Married,Urban,87423.0,688984.0,12,,2,0,4
+2023-12-02,38,Female,Salaried,Graduate,Divorced,,54601.0,437555.0,12,640.0,0,0,6
+2021-01-28,47,Female,Salaried,Diploma,Single,Urban,42689.0,693645.0,60,774.0,5,1,3
+2022-09-10,47,Male,Salaried,Postgraduate,Married,Rural,53075.0,466583.0,36,651.0,0,0,1
+2025-07-04,39,Male,Salaried,Postgraduate,Divorced,Rural,63335.0,299268.0,48,682.0,0,1,0
+2022-05-10,55,Female,Salaried,Diploma,Married,Semiurban,61885.0,343008.0,36,697.0,3,1,0
+2021-02-06,43,Male,Self-employed,Graduate,Divorced,Rural,34143.0,183503.0,60,640.0,4,1,5
+2025-04-01,24,Female,Business,High School,Married,Urban,,290136.0,48,711.0,0,1,5
+2025-09-18,51,Male,,Postgraduate,Single,Urban,63021.0,385557.0,48,645.0,1,0,6
+2025-11-07,43,Female,Self-employed,Postgraduate,Married,Urban,113384.0,594645.0,72,653.0,3,0,4
+2025-09-24,46,Male,Business,Postgraduate,Married,Urban,,759739.0,24,769.0,4,1,3
+2025-03-27,43,Female,Unemployed,Diploma,Married,Semiurban,39229.0,201207.0,60,612.0,1,1,5
+2022-09-22,43,Male,Self-employed,High School,Married,Urban,51678.0,520709.0,12,523.0,2,0,2
+2021-02-25,24,Female,Business,Diploma,Married,Urban,25804.0,262702.0,36,785.0,3,0,5
+2023-09-14,43,Male,Business,High School,Single,Semiurban,45004.0,535445.0,60,846.0,3,0,3
+2021-04-28,52,Male,Business,High School,Married,Rural,64943.0,426404.0,48,654.0,3,1,6
+2022-11-02,33,Female,Salaried,High School,Single,Urban,84529.0,120437.0,48,554.0,2,0,6
+2023-12-08,45,Male,Salaried,Postgraduate,Married,Rural,,617093.0,36,660.0,0,1,1
+2025-09-04,22,Male,Salaried,High School,Married,Semiurban,43609.0,341100.0,36,661.0,4,0,5
+2021-09-25,34,Male,Salaried,High School,Married,Urban,15000.0,353898.0,36,668.0,3,1,5
+2021-07-05,38,Male,Salaried,Postgraduate,Married,Semiurban,54421.0,257445.0,48,608.0,3,0,6
+2024-05-28,60,Male,Salaried,Graduate,Single,Urban,,332229.0,36,718.0,0,1,0
+2020-01-15,29,Female,Self-employed,Graduate,Divorced,Urban,46352.0,527020.0,36,714.0,0,1,3
+2023-05-26,32,Male,Self-employed,Graduate,Married,Semiurban,38709.0,415936.0,36,583.0,3,0,2
+2024-06-22,37,Female,Business,Postgraduate,Married,Urban,55926.0,509159.0,36,725.0,0,0,3
+2022-04-21,60,Female,Salaried,Graduate,Single,Urban,19330.0,515146.0,36,813.0,5,1,3
+2024-12-20,55,Male,Salaried,Graduate,Single,Semiurban,25725.0,687719.0,24,691.0,1,0,3
+2022-03-23,22,Female,Business,,Married,Urban,104843.0,388298.0,60,658.0,2,0,4
+2024-04-05,30,Female,Business,Graduate,Divorced,Rural,29677.0,184166.0,48,671.0,4,1,5
+2022-10-13,53,Female,Unemployed,Diploma,Married,,33871.0,642100.0,24,720.0,1,1,3
+2020-02-28,23,Male,Business,Graduate,Single,Rural,98412.0,390332.0,48,568.0,1,1,4
+2023-03-08,55,Male,Business,High School,Married,Rural,,650627.0,60,691.0,2,0,1
+2020-04-18,32,Male,Salaried,Graduate,Married,Rural,32226.0,519008.0,36,655.0,2,1,2
+2025-08-01,57,Female,Salaried,Diploma,Married,Rural,49899.0,426395.0,24,800.0,1,1,3
+2023-08-11,32,Female,Salaried,High School,Single,Urban,65514.0,512780.0,12,669.0,2,0,1
+2022-03-26,38,Female,Self-employed,Diploma,Married,Semiurban,,801182.0,12,788.0,4,0,3
+2022-12-01,47,Male,Business,Postgraduate,Married,Urban,36289.0,823856.0,60,608.0,1,0,2
+2023-09-18,26,Female,Salaried,Diploma,Single,Rural,52604.0,462489.0,72,718.0,0,0,3
+2021-07-24,43,Male,Self-employed,Graduate,Married,Semiurban,75101.0,478834.0,12,701.0,1,0,0
+2021-09-23,41,Female,Salaried,Postgraduate,Divorced,Urban,67565.0,643723.0,60,624.0,1,0,1
+2022-07-06,52,Male,Salaried,High School,Single,Rural,49725.0,297781.0,12,692.0,0,0,5
+2021-07-20,60,Female,Salaried,Graduate,Single,Urban,55056.0,509953.0,48,759.0,0,1,3
+2024-07-18,47,Female,Salaried,Diploma,Married,,27752.0,445345.0,60,659.0,2,1,2
+2020-08-15,37,Male,Business,Diploma,Single,Semiurban,52760.0,506503.0,36,570.0,1,1,2
+2024-12-16,37,Male,Salaried,Graduate,Single,Urban,52139.0,299994.0,12,679.0,5,0,5
+2022-02-02,37,Female,Business,Postgraduate,Married,Semiurban,63108.0,163878.0,48,621.0,1,1,6
+2023-05-14,53,Male,Self-employed,Diploma,Married,Rural,45783.0,76863.0,72,658.0,0,1,5
+2020-12-11,33,Female,Salaried,Graduate,Single,Urban,68374.0,248871.0,36,675.0,3,0,0
+2022-04-24,27,Female,Salaried,Diploma,Single,Semiurban,80280.0,367438.0,24,569.0,4,1,6
+2024-07-11,34,Female,Business,Graduate,Married,Urban,61419.0,397226.0,24,575.0,1,1,6
+2021-08-16,21,Male,Salaried,Graduate,Married,Semiurban,65739.0,798702.0,48,711.0,0,0,1
+2020-10-16,25,Male,Business,Graduate,Married,Urban,59169.0,649079.0,48,646.0,0,0,1
+2023-02-17,24,Male,Salaried,Graduate,Married,Rural,58002.0,276824.0,60,513.0,2,1,6
+2020-12-22,51,Female,Self-employed,High School,Divorced,Rural,42126.0,512588.0,60,731.0,1,1,3
+2021-11-20,49,Male,Business,Graduate,Married,Urban,64963.0,376726.0,60,698.0,1,1,0
+2022-09-13,48,Male,Salaried,Graduate,Single,Urban,,398815.0,60,634.0,0,0,6
+2023-05-20,39,Male,Salaried,Graduate,Married,Semiurban,104050.0,483359.0,36,594.0,1,0,4
+2023-11-01,49,Female,Unemployed,High School,Married,,92614.0,561451.0,48,734.0,5,1,0
+2024-01-22,27,Male,Salaried,Graduate,Single,Semiurban,66489.0,388933.0,36,703.0,2,0,0
+2025-01-23,57,Female,Salaried,Graduate,Single,Urban,41213.0,641493.0,36,835.0,1,1,3
+2020-05-24,41,Female,Salaried,High School,Married,Urban,33527.0,244451.0,72,707.0,0,1,5
+2022-03-04,58,Female,Salaried,Diploma,Single,Rural,84205.0,451141.0,48,705.0,1,0,0
+2020-01-03,27,Female,Business,Graduate,Single,Semiurban,63780.0,917581.0,72,669.0,1,1,1
+2020-01-21,40,Female,Business,Graduate,Single,Rural,68563.0,490154.0,36,733.0,3,1,0
+2021-04-10,48,Female,Salaried,Diploma,Married,Semiurban,19619.0,707979.0,48,,4,1,2
+2023-08-03,40,Male,Business,Postgraduate,Married,Rural,78404.0,466474.0,48,,4,0,0
+2025-05-13,38,Female,Salaried,Graduate,Married,Urban,67997.0,554540.0,24,646.0,5,0,1
+2024-08-21,27,Female,Salaried,Graduate,Single,Urban,33571.0,439779.0,36,652.0,5,0,2
+2023-11-17,36,Female,Self-employed,Graduate,Single,,47626.0,419327.0,48,649.0,5,1,2
+2024-08-31,30,Female,Unemployed,Graduate,Married,Rural,63802.0,309693.0,12,731.0,0,1,0
+2021-01-11,33,Female,Salaried,Graduate,Married,Urban,59154.0,527454.0,72,777.0,0,0,3
+2025-01-14,48,Female,Salaried,Postgraduate,Married,Urban,51572.0,296723.0,24,650.0,1,1,5
+2025-05-04,46,Male,Salaried,Graduate,Single,Semiurban,55723.0,569805.0,24,652.0,2,0,1
+2020-07-27,45,Male,Business,Graduate,Single,Urban,52456.0,645352.0,60,700.0,0,0,1
+2022-10-26,35,Male,Salaried,Graduate,Single,Urban,61356.0,515976.0,24,664.0,3,1,1
+2024-12-23,59,Male,Salaried,Graduate,Married,Rural,90373.0,398475.0,60,742.0,2,0,0
+2022-11-09,24,Male,Self-employed,High School,Married,Urban,15000.0,531714.0,60,534.0,2,1,2
+2025-01-15,34,Male,Salaried,Graduate,Married,Semiurban,52789.0,394439.0,12,626.0,0,1,6
+2025-08-11,25,Male,Salaried,Graduate,Married,Urban,61883.0,618398.0,48,629.0,1,1,1
+2022-11-05,34,Female,Salaried,Postgraduate,Married,Urban,64512.0,120347.0,48,529.0,0,1,6
+2020-05-10,59,Male,Salaried,Graduate,Married,Semiurban,49818.0,389591.0,60,617.0,3,0,6
